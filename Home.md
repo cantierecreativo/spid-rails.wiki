@@ -6,3 +6,5 @@ TODO List
 * Rimuovere Gemfile.lock dal repository
 * Introdurre Simplecov
 * Introdurre TravisCI
+* Allargare a ruby 2.0 come minima versione
+* Allargare a rails 4.0 come minima versione
